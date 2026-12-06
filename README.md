@@ -32,11 +32,11 @@ Lighthouse is installed together with FQLite; there is no separate installer. Th
 
 | Platform | File | Size |
 |---|---|---|
-| macOS (Apple Silicon) | [fqlite-5.41-macOS-arm64.dmg](https://github.com/pawlaszczyk/fqlite/releases/download/5.41/fqlite-5.41-macOS-arm64.dmg) | 421.8 MB |
-| macOS (Intel) | [fqlite-5.41-macOS-x86_64.dmg](https://github.com/pawlaszczyk/fqlite/releases/download/5.41/fqlite-5.41-macOS-x86_64.dmg) | 426.3 MB |
-| Windows | [fqlite-5.41-windows.exe](https://github.com/pawlaszczyk/fqlite/releases/download/5.41/fqlite-5.41-windows.exe) | 419.5 MB |
-| Linux (Debian/Ubuntu, .deb) | [fqlite-5.41-x86_64.deb](https://github.com/pawlaszczyk/fqlite/releases/download/5.41/fqlite-5.41-x86_64.deb) | 424.3 MB |
-| Linux (Fedora/RHEL, .rpm) | [fqlite-5.41-x86_64.rpm](https://github.com/pawlaszczyk/fqlite/releases/download/5.41/fqlite-5.41-x86_64.rpm) | 424.3 MB |
+| macOS (Apple Silicon) | [fqlite-5.41-macOS-arm64.dmg](https://github.com/pawlaszczyk/fqlite/releases/download/5.41/fqlite-5.41-macOS-arm64.dmg) | 423.8 MB |
+| macOS (Intel) | [fqlite-5.41-macOS-x86_64.dmg](https://github.com/pawlaszczyk/fqlite/releases/download/5.41/fqlite-5.41-macOS-x86_64.dmg) | 427.9 MB |
+| Windows | [fqlite-5.41-windows.exe](https://github.com/pawlaszczyk/fqlite/releases/download/5.41/fqlite-5.41-windows.exe) | 421.3 MB |
+| Linux (Debian/Ubuntu, .deb) | [fqlite-5.41-x86_64.deb](https://github.com/pawlaszczyk/fqlite/releases/download/5.41/fqlite-5.41-x86_64.deb) | 426.1 MB |
+| Linux (Fedora/RHEL, .rpm) | [fqlite-5.41-x86_64.rpm](https://github.com/pawlaszczyk/fqlite/releases/download/5.41/fqlite-5.41-x86_64.rpm) | 426.1 MB |
 | Java (all platforms) | [fqlite-headless-5.41.jar](https://github.com/pawlaszczyk/fqlite/releases/download/5.41/fqlite-headless-5.41.jar) | 1.8 MB |
 | Java (all platforms) | [fqlite-mcp-0.1.0.jar](https://github.com/pawlaszczyk/fqlite/releases/download/5.41/fqlite-mcp-0.1.0.jar) | 3.2 MB |
 | Other | [fqlite-headless-5.41.zip](https://github.com/pawlaszczyk/fqlite/releases/download/5.41/fqlite-headless-5.41.zip) | 2.7 MB |
